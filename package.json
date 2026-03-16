@@ -1,0 +1,15 @@
+{
+  "name": "node_api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Serverless contacts API for tracking_app, deployable on Vercel",
+  "scripts": {
+    "dev": "vercel dev",
+    "lint": "echo \"no lint configured\"",
+    "test": "echo \"no tests configured\""
+  },
+  "dependencies": {
+    "pg": "^8.13.1",
+    "zod": "^3.23.8"
+  }
+}
